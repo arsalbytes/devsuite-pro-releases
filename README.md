@@ -10,7 +10,7 @@
 [![Release](https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/arsalbytes/devsuite-pro-releases/releases/latest)
 [![Architecture](https://img.shields.io/badge/Architecture-Zero--Copy%20NTFS%20Junctions-blueviolet?style=for-the-badge)](#1-sub-100ms-multi-version-runtime-management)
 [![Auto--Update](https://img.shields.io/badge/Auto--Update-Silent%20Atomic%20Swapping-success?style=for-the-badge)](#14-silent-background-auto-updater)
-[![License](https://img.shields.io/badge/License-Freeware-orange?style=for-the-badge)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [Download Installer](#-download--installation) • [Key Features](#-complete-features-guide) • [Services & Matrix](#-integrated-stack--service-matrix) • [Database Studio](#6-native-multi-engine-database-explorer) • [DevSpaces](#17--devspaces--multi-monitor-workspace-launcher) • [Android Emulators](#18--local-android-emulator-manager-avd-studio) • [Quick Connect (.env)](#-framework-quick-connect-examples) • [Documentation Guides](#-comprehensive-documentation--guides)
 
